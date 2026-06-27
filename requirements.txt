@@ -1,0 +1,21 @@
+# OpenAI Agents SDK — general runner (run_agent.py), pointed at OpenRouter
+openai-agents>=0.17.7
+openai>=1.0.0
+
+# Claude Agent SDK — Claude runner (run_claude_agent.py)
+# Also needs the Claude Code CLI: npm i -g @anthropic-ai/claude-code
+claude-agent-sdk>=0.1.0
+
+# Deck building (the pptx skill) + HTML->PPTX conversion (the html-to-pptx skill,
+# vendored in skills/html-to-pptx) — used by the models at build time
+python-pptx>=1.0.0
+html-to-pptx>=0.2.1
+playwright>=1.40.0
+lxml>=5.0.0
+
+# Visual QA: rendering slides to images (--visual-qa) and the html-to-pptx extra
+Pillow>=10.0.0
+pymupdf>=1.24.0
+
+# Environment variable loading (.env)
+python-dotenv>=1.0.0

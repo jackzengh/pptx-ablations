@@ -1,0 +1,18 @@
+[project]
+name = "pptx-ablations"
+version = "0.1.0"
+description = "Build the same pptx deck across model x harness x skill combos"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openai-agents>=0.17.7",
+    "openai>=1.0.0",
+    "claude-agent-sdk>=0.1.0",
+    "python-pptx>=1.0.0",
+    "html-to-pptx>=0.2.1",
+    "playwright>=1.40.0",
+    "lxml>=5.0.0",
+    "Pillow>=10.0.0",
+    "pymupdf>=1.24.0",
+    "python-dotenv>=1.0.0",
+]
