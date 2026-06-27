@@ -1,0 +1,202 @@
+{"kind":"deck","id":"pr/9w8s9o","name":"Deck"}
+{"kind":"layout","layoutId":"644ac332-f08e-49c3-b274-2e851a6ff827","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"f84d2e32-b313-4b29-85dc-0971eb17d140","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/xic7sr","slide":1,"title":"Take-Two Interactive","textShapes":5}
+{"kind":"shape","id":"sh/y1kre1w7","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":1,"bbox":[56,72,1168,1]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":1,"text":"Take-Two Interactive","textPreview":"Take-Two Interactive","textChars":20,"textLines":1,"bbox":[56,116,780,58]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":1,"text":"The financial story of FY2021 and H1 FY2022","textPreview":"The financial story of FY2021 and H1 FY2022","textChars":43,"textLines":1,"bbox":[56,194,920,62]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":1,"text":"Record fiscal 2021 results and the first half of fiscal 2022 - a publisher of owned, iconic franchises (Nasdaq: TTWO)","textPreview":"Record fiscal 2021 results and the first half of fiscal 2022 - a publisher of owned, iconic franchises (Nasdaq: TTWO)","textChars":117,"textLines":1,"bbox":[56,304,740,96]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":1,"text":"Fiscal year ended March 31, 2021, and the six months ended September 30, 2021","textPreview":"Fiscal year ended March 31, 2021, and the six months ended September 30, 2021","textChars":77,"textLines":1,"bbox":[56,590,760,28]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":1,"text":"NASDAQ: TTWO","textPreview":"NASDAQ: TTWO","textChars":12,"textLines":1,"bbox":[1042,590,180,24]}
+{"kind":"notes","id":"nt/xic7sr","slide":1,"text":""}
+{"kind":"slide","id":"sl/nt95tc","slide":2,"title":"02","textShapes":8}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":2,"name":"takeaway-title","text":"This overview links Take-Two's record FY2021 to the investment phase underway in H1 FY2022","textPreview":"This overview links Take-Two's record FY2021 to the investment phase underway in H1 FY2022","textChars":90,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":2,"name":"source-footer","text":"Source: Take-Two FY2021 Form 10-K; Q2 FY2022 earnings release and Form 10-Q.","textPreview":"Source: Take-Two FY2021 Form 10-K; Q2 FY2022 earnings release and Form 10-Q.","textChars":76,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":2,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":2,"text":"CONTEXT FOR THIS OVERVIEW","textPreview":"CONTEXT FOR THIS OVERVIEW","textChars":25,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":2,"text":"What this covers","textPreview":"What this covers","textChars":16,"textLines":1,"bbox":[72,170,500,32]}
+{"kind":"shape","id":"sh/7u54zido","slide":2,"bbox":[56,158,548,426]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":2,"text":"- Summarizes financial performance across revenue, profitability, revenue mix, and capital position.\n- Uses three lenses: multi-year growth, the FY2021 record year, and early-FY2022 trajectory.\n- All figures are as reported; net bookings is the company's key operational non-GAAP metric.","textPreview":"- Summarizes financial performance across revenue, profitability, revenue mix, and capital position. | - Uses three lenses: multi-year gr...","textChars":287,"textLines":3,"bbox":[82,224,480,300]}
+{"kind":"shape","id":"sh/psfil0rq","slide":2,"bbox":[676,158,548,426]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":2,"text":"How Take-Two is built","textPreview":"How Take-Two is built","textChars":21,"textLines":1,"bbox":[692,170,500,32]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":2,"text":"- Five publishing labels: Rockstar Games, 2K, Private Division, Social Point, and Playdots.\n- 27 proprietary franchises across action, sports, strategy, and mobile genres.\n- Grand Theft Auto is the cornerstone IP; GTA V alone has sold in over 155M units since launch.\n- 6,495 full-time employees as of March 31, 2021; 77% in product development.","textPreview":"- Five publishing labels: Rockstar Games, 2K, Private Division, Social Point, and Playdots. | - 27 proprietary franchises across action, ...","textChars":345,"textLines":4,"bbox":[702,224,480,310]}
+{"kind":"notes","id":"nt/nt95tc","slide":2,"text":""}
+{"kind":"slide","id":"sl/3euydk","slide":3,"title":"03","textShapes":13}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":3,"name":"takeaway-title","text":"Fiscal 2021 set company records across every headline metric","textPreview":"Fiscal 2021 set company records across every headline metric","textChars":60,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":3,"name":"source-footer","text":"Source: FY2021 10-K, Consolidated Statements of Operations; FY2021 earnings release (Net Bookings).","textPreview":"Source: FY2021 10-K, Consolidated Statements of Operations; FY2021 earnings release (Net Bookings).","textChars":99,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/u9knih4b","slide":3,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/judg7ads","slide":3,"text":"FY2021 RECORDS","textPreview":"FY2021 RECORDS","textChars":14,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"shape","id":"sh/cfa9w3m9","slide":3,"bbox":[56,176,260,138]}
+{"kind":"textbox","id":"sh/1032lszq","slide":3,"text":"NET REVENUE","textPreview":"NET REVENUE","textChars":11,"textLines":1,"bbox":[74,192,224,22]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":3,"text":"$3,373M","textPreview":"$3,373M","textChars":7,"textLines":1,"bbox":[74,224,224,54]}
+{"kind":"shape","id":"sh/nyd0z610","slide":3,"bbox":[348,176,260,138]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":3,"text":"NET INCOME","textPreview":"NET INCOME","textChars":10,"textLines":1,"bbox":[366,192,224,22]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":3,"text":"$589M","textPreview":"$589M","textChars":5,"textLines":1,"bbox":[366,224,224,54]}
+{"kind":"shape","id":"sh/d8bat47y","slide":3,"bbox":[640,176,260,138]}
+{"kind":"textbox","id":"sh/knih4byh","slide":3,"text":"DILUTED EPS","textPreview":"DILUTED EPS","textChars":11,"textLines":1,"bbox":[658,192,224,22]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":3,"text":"$5.09","textPreview":"$5.09","textChars":5,"textLines":1,"bbox":[658,224,224,54]}
+{"kind":"shape","id":"sh/29gr2p8n","slide":3,"bbox":[932,176,260,138]}
+{"kind":"textbox","id":"sh/d0z61032","slide":3,"text":"NET BOOKINGS","textPreview":"NET BOOKINGS","textChars":12,"textLines":1,"bbox":[950,192,224,22]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":3,"text":"$3,553M","textPreview":"$3,553M","textChars":7,"textLines":1,"bbox":[950,224,224,54]}
+{"kind":"shape","id":"sh/vixczed8","slide":3,"bbox":[56,374,1168,188]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":3,"text":"- Net revenue rose 9% year over year to a company record $3.37 billion.\n- Net income grew 46% to $589 million, the highest in company history.\n- Net bookings - the forward-looking demand metric - reached $3.55 billion, up 19%.","textPreview":"- Net revenue rose 9% year over year to a company record $3.37 billion. | - Net income grew 46% to $589 million, the highest in company h...","textChars":226,"textLines":3,"bbox":[86,408,1080,120]}
+{"kind":"notes","id":"nt/3euydk","slide":3,"text":""}
+{"kind":"slide","id":"sl/d4z7gs","slide":4,"title":"04","textShapes":7}
+{"kind":"textbox","id":"sh/dsji5sne","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/61032lsz","slide":4,"name":"takeaway-title","text":"Net revenue has grown every year, up 26% over three years to a record $3.4B","textPreview":"Net revenue has grown every year, up 26% over three years to a record $3.4B","textChars":75,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":4,"name":"source-footer","text":"Source: FY2021 10-K (FY2019-FY2021 exact); stockanalysis.com (FY2017-FY2018). Note: net revenue is GAAP and differs from net bookings.","textPreview":"Source: FY2021 10-K (FY2019-FY2021 exact); stockanalysis.com (FY2017-FY2018). Note: net revenue is GAAP and differs from net bookings.","textChars":134,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/oj2t83it","slide":4,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":4,"text":"REVENUE TREND","textPreview":"REVENUE TREND","textChars":13,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":4,"text":"Net revenue, fiscal years ended March 31 ($M)","textPreview":"Net revenue, fiscal years ended March 31 ($M)","textChars":45,"textLines":1,"bbox":[56,136,700,22]}
+{"kind":"shape","id":"sh/vy90je9c","slide":4,"bbox":[56,160,700,430]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":4,"bbox":[790,160,434,430]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":4,"text":"So what","textPreview":"So what","textChars":7,"textLines":1,"bbox":[814,182,386,32]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":4,"text":"- Five straight years of top-line expansion, accelerating sharply from FY2019 onward.\n- FY2021's $3.37B is an all-time high, +9% over FY2020 and +26% over FY2019.\n- Growth has been driven by the shift to recurrent consumer spending.","textPreview":"- Five straight years of top-line expansion, accelerating sharply from FY2019 onward. | - FY2021's $3.37B is an all-time high, +9% over F...","textChars":232,"textLines":3,"bbox":[814,232,370,300]}
+{"kind":"chart","id":"ch/kre1w7mp","slide":4,"name":"","chartType":"line","bbox":[90,198,635,335]}
+{"kind":"notes","id":"nt/d4z7gs","slide":4,"text":""}
+{"kind":"slide","id":"sl/dbaarx","slide":5,"title":"05","textShapes":7}
+{"kind":"textbox","id":"sh/cbulwval","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":5,"name":"takeaway-title","text":"Margins expanded sharply: gross margin reached 54.5% and operating margin 18.7%","textPreview":"Margins expanded sharply: gross margin reached 54.5% and operating margin 18.7%","textChars":79,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/u54zidon","slide":5,"name":"source-footer","text":"Source: FY2021 10-K, Statements of Operations. Margins computed on GAAP net revenue.","textPreview":"Source: FY2021 10-K, Statements of Operations. Margins computed on GAAP net revenue.","textChars":84,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":5,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":5,"text":"PROFITABILITY","textPreview":"PROFITABILITY","textChars":13,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":5,"text":"Gross margin and operating margin, FY2019-FY2021 (% of net revenue)","textPreview":"Gross margin and operating margin, FY2019-FY2021 (% of net revenue)","textChars":67,"textLines":1,"bbox":[56,136,700,22]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":5,"bbox":[56,160,700,430]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":5,"bbox":[790,160,434,430]}
+{"kind":"textbox","id":"sh/u54zidon","slide":5,"text":"Margin bridge","textPreview":"Margin bridge","textChars":13,"textLines":1,"bbox":[814,182,386,32]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":5,"text":"- Gross margin climbed nearly 12 points in two years as higher-margin digital and recurrent revenue grew.\n- Income from operations more than tripled, from $207M to $629M.\n- Net income margin reached 17.5% in FY2021, up from 12.5% in FY2019.","textPreview":"- Gross margin climbed nearly 12 points in two years as higher-margin digital and recurrent revenue grew. | - Income from operations more...","textChars":240,"textLines":3,"bbox":[814,232,370,300]}
+{"kind":"chart","id":"ch/5gbq1ory","slide":5,"name":"","chartType":"bar","bbox":[90,200,635,330]}
+{"kind":"notes","id":"nt/dbaarx","slide":5,"text":""}
+{"kind":"slide","id":"sl/nng8bq","slide":6,"title":"06","textShapes":7}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":6,"name":"takeaway-title","text":"Recurrent consumer spending became the majority of revenue, flipping the model","textPreview":"Recurrent consumer spending became the majority of revenue, flipping the model","textChars":78,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":6,"name":"source-footer","text":"Source: FY2021 10-K, net revenue by type. RCS = recurrent consumer spending: in-game purchases, virtual currency, add-on content.","textPreview":"Source: FY2021 10-K, net revenue by type. RCS = recurrent consumer spending: in-game purchases, virtual currency, add-on content.","textChars":129,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":6,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":6,"text":"REVENUE MIX","textPreview":"REVENUE MIX","textChars":11,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":6,"text":"Net revenue by type, FY2020 vs FY2021 ($M)","textPreview":"Net revenue by type, FY2020 vs FY2021 ($M)","textChars":42,"textLines":1,"bbox":[56,136,700,22]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":6,"bbox":[56,160,700,430]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":6,"bbox":[790,160,434,430]}
+{"kind":"textbox","id":"sh/ulwval87","slide":6,"text":"Why it matters","textPreview":"Why it matters","textChars":14,"textLines":1,"bbox":[814,182,386,32]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":6,"text":"- RCS grew 50% year over year and became the majority of revenue for the first time.\n- RCS reached 62% of net revenue in FY2021, up from 45% a year earlier.\n- The shift de-risks the model: revenue is increasingly recurring rather than tied to new-title launches.","textPreview":"- RCS grew 50% year over year and became the majority of revenue for the first time. | - RCS reached 62% of net revenue in FY2021, up fro...","textChars":262,"textLines":3,"bbox":[814,232,370,300]}
+{"kind":"chart","id":"ch/1gvy90je","slide":6,"name":"","chartType":"bar","bbox":[90,200,635,330]}
+{"kind":"notes","id":"nt/nng8bq","slide":6,"text":""}
+{"kind":"slide","id":"sl/0chg9y","slide":7,"title":"07","textShapes":7}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":7,"name":"takeaway-title","text":"Revenue is overwhelmingly digital and led by the U.S., with 40% from abroad","textPreview":"Revenue is overwhelmingly digital and led by the U.S., with 40% from abroad","textChars":75,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":7,"name":"source-footer","text":"Source: FY2021 10-K, net revenue by distribution channel and by geography.","textPreview":"Source: FY2021 10-K, net revenue by distribution channel and by geography.","textChars":74,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/9knih4by","slide":7,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":7,"text":"CHANNEL AND GEOGRAPHY","textPreview":"CHANNEL AND GEOGRAPHY","textChars":21,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":7,"text":"By channel","textPreview":"By channel","textChars":10,"textLines":1,"bbox":[56,155,350,28]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":7,"text":"By geography","textPreview":"By geography","textChars":12,"textLines":1,"bbox":[682,155,350,28]}
+{"kind":"shape","id":"sh/yd0z6103","slide":7,"bbox":[56,438,1168,124]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":7,"text":"- Digital delivery reached 86.6% of net revenue, up from 63% just two years earlier.\n- The U.S. drove growth at +14%; international held 40% of revenue, with Asia ~7% of net bookings - a stated expansion opportunity.","textPreview":"- Digital delivery reached 86.6% of net revenue, up from 63% just two years earlier. | - The U.S. drove growth at +14%; international hel...","textChars":216,"textLines":2,"bbox":[84,466,1080,70]}
+{"kind":"table","id":"tb/7y1kre1w","slide":7,"name":"","rows":3,"cols":3,"preview":"Channel | FY2021 ($M) | Share","bbox":[56,195,500,154]}
+{"kind":"table","id":"tb/p8nqxs72","slide":7,"name":"","rows":3,"cols":4,"preview":"Geography | FY2020 ($M) | FY2021 ($M) | Growth","bbox":[682,195,542,190]}
+{"kind":"notes","id":"nt/0chg9y","slide":7,"text":""}
+{"kind":"slide","id":"sl/lqcag5","slide":8,"title":"08","textShapes":7}
+{"kind":"textbox","id":"sh/3m94fu18","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":8,"name":"takeaway-title","text":"Console anchors the business while PC and mobile broaden the base","textPreview":"Console anchors the business while PC and mobile broaden the base","textChars":65,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":8,"name":"source-footer","text":"Source: FY2021 10-K, net revenue by platform.","textPreview":"Source: FY2021 10-K, net revenue by platform.","textChars":45,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/adsji5sn","slide":8,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":8,"text":"PLATFORM MIX","textPreview":"PLATFORM MIX","textChars":12,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/sji5snel","slide":8,"text":"FY2021 net revenue by platform ($M)","textPreview":"FY2021 net revenue by platform ($M)","textChars":35,"textLines":1,"bbox":[56,136,700,22]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":8,"bbox":[56,160,700,430]}
+{"kind":"shape","id":"sh/za1gvy90","slide":8,"bbox":[790,160,434,430]}
+{"kind":"textbox","id":"sh/z61032ls","slide":8,"text":"Platform readout","textPreview":"Platform readout","textChars":16,"textLines":1,"bbox":[814,182,386,32]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":8,"text":"- Console delivered 75% of FY2021 net revenue, led by GTA and NBA 2K.\n- PC and other contributed $856M, including a growing mobile and PC-digital base.\n- Grand Theft Auto products alone represented 29.2% of total net revenue.","textPreview":"- Console delivered 75% of FY2021 net revenue, led by GTA and NBA 2K. | - PC and other contributed $856M, including a growing mobile and ...","textChars":225,"textLines":3,"bbox":[814,232,370,300]}
+{"kind":"chart","id":"ch/qd4vmtwr","slide":8,"name":"","chartType":"doughnut","bbox":[140,205,530,320]}
+{"kind":"notes","id":"nt/lqcag5","slide":8,"text":""}
+{"kind":"slide","id":"sl/igh01w","slide":9,"title":"09","textShapes":13}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/d0z61032","slide":9,"name":"takeaway-title","text":"A fortress balance sheet: $2.7B in cash and investments funds the pipeline","textPreview":"A fortress balance sheet: $2.7B in cash and investments funds the pipeline","textChars":74,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":9,"name":"source-footer","text":"Source: FY2021 10-K, Balance Sheet and Statement of Cash Flows.","textPreview":"Source: FY2021 10-K, Balance Sheet and Statement of Cash Flows.","textChars":63,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/v6psfil0","slide":9,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":9,"text":"BALANCE SHEET","textPreview":"BALANCE SHEET","textChars":13,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"shape","id":"sh/d8bat47y","slide":9,"bbox":[56,176,260,138]}
+{"kind":"textbox","id":"sh/knih4byh","slide":9,"text":"CASH & EQUIVALENTS","textPreview":"CASH & EQUIVALENTS","textChars":18,"textLines":1,"bbox":[74,192,224,22]}
+{"kind":"textbox","id":"sh/val87ed8","slide":9,"text":"$1,423M","textPreview":"$1,423M","textChars":7,"textLines":1,"bbox":[74,224,224,54]}
+{"kind":"shape","id":"sh/6psfil0r","slide":9,"bbox":[348,176,260,138]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":9,"text":"SHORT-TERM INVESTMENTS","textPreview":"SHORT-TERM INVESTMENTS","textChars":22,"textLines":1,"bbox":[366,192,224,22]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":9,"text":"$1,309M","textPreview":"$1,309M","textChars":7,"textLines":1,"bbox":[366,224,224,54]}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":9,"bbox":[640,176,260,138]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":9,"text":"OPERATING CASH FLOW","textPreview":"OPERATING CASH FLOW","textChars":19,"textLines":1,"bbox":[658,192,224,22]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":9,"text":"$912M","textPreview":"$912M","textChars":5,"textLines":1,"bbox":[658,224,224,54]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":9,"bbox":[932,176,260,138]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":9,"text":"STOCKHOLDERS' EQUITY","textPreview":"STOCKHOLDERS' EQUITY","textChars":20,"textLines":1,"bbox":[950,192,224,22]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":9,"text":"$3,332M","textPreview":"$3,332M","textChars":7,"textLines":1,"bbox":[950,224,224,54]}
+{"kind":"shape","id":"sh/83itgfml","slide":9,"bbox":[56,374,1168,188]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":9,"text":"- Take-Two held $2.7 billion in cash and short-term investments at fiscal year-end, against modest liabilities.\n- Operating cash flow rose 33% to $912 million, funding development of the multi-year slate internally.\n- Total assets were $6.0 billion with $3.3 billion of stockholders' equity - capacity for content investment and M&A.","textPreview":"- Take-Two held $2.7 billion in cash and short-term investments at fiscal year-end, against modest liabilities. | - Operating cash flow r...","textChars":333,"textLines":3,"bbox":[86,408,1080,120]}
+{"kind":"notes","id":"nt/igh01w","slide":9,"text":""}
+{"kind":"slide","id":"sl/j7ojj3","slide":10,"title":"10","textShapes":4}
+{"kind":"textbox","id":"sh/psfil0rq","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":10,"text":"Part Two","textPreview":"Part Two","textChars":8,"textLines":1,"bbox":[56,80,300,28]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":10,"text":"The first half of fiscal 2022","textPreview":"The first half of fiscal 2022","textChars":29,"textLines":1,"bbox":[56,156,800,100]}
+{"kind":"textbox","id":"sh/wval87ed","slide":10,"text":"Investing through a transition year while recurrent spending deepens","textPreview":"Investing through a transition year while recurrent spending deepens","textChars":68,"textLines":1,"bbox":[56,304,760,60]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":10,"bbox":[56,580,1168,1]}
+{"kind":"notes","id":"nt/j7ojj3","slide":10,"text":""}
+{"kind":"slide","id":"sl/n1t8jq","slide":11,"title":"11","textShapes":13}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":11,"name":"takeaway-title","text":"Q2 FY2022 revenue held steady as the company invested for its largest-ever pipeline","textPreview":"Q2 FY2022 revenue held steady as the company invested for its largest-ever pipeline","textChars":83,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":11,"name":"source-footer","text":"Source: Q2 FY2022 earnings release and Form 10-Q, quarter ended September 30, 2021.","textPreview":"Source: Q2 FY2022 earnings release and Form 10-Q, quarter ended September 30, 2021.","textChars":83,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":11,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":11,"text":"Q2 FY2022","textPreview":"Q2 FY2022","textChars":9,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"shape","id":"sh/9knih4by","slide":11,"bbox":[56,176,260,138]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":11,"text":"Q2 NET REVENUE","textPreview":"Q2 NET REVENUE","textChars":14,"textLines":1,"bbox":[74,192,224,22]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":11,"text":"$858M","textPreview":"$858M","textChars":5,"textLines":1,"bbox":[74,224,224,54]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":11,"bbox":[348,176,260,138]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":11,"text":"Q2 OPERATING INCOME","textPreview":"Q2 OPERATING INCOME","textChars":19,"textLines":1,"bbox":[366,192,224,22]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":11,"text":"$20M","textPreview":"$20M","textChars":4,"textLines":1,"bbox":[366,224,224,54]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":11,"bbox":[640,176,260,138]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":11,"text":"Q2 DILUTED EPS","textPreview":"Q2 DILUTED EPS","textChars":14,"textLines":1,"bbox":[658,192,224,22]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":11,"text":"$0.09","textPreview":"$0.09","textChars":5,"textLines":1,"bbox":[658,224,224,54]}
+{"kind":"shape","id":"sh/94fu18jq","slide":11,"bbox":[932,176,260,138]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":11,"text":"Q2 NET BOOKINGS","textPreview":"Q2 NET BOOKINGS","textChars":15,"textLines":1,"bbox":[950,192,224,22]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":11,"text":"$985M","textPreview":"$985M","textChars":5,"textLines":1,"bbox":[950,224,224,54]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":11,"bbox":[56,374,1168,188]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":11,"text":"- Net bookings grew 3% to $985M; recurrent consumer spending rose to 69% of net bookings.\n- Operating income was $20M, down from $115M a year earlier, as Take-Two stepped up development investment.\n- Gross margin was 46.8%; the quarter reflects a deliberate build-up ahead of a record forward slate.","textPreview":"- Net bookings grew 3% to $985M; recurrent consumer spending rose to 69% of net bookings. | - Operating income was $20M, down from $115M ...","textChars":299,"textLines":3,"bbox":[86,408,1080,120]}
+{"kind":"notes","id":"nt/n1t8jq","slide":11,"text":""}
+{"kind":"slide","id":"sl/mxc59i","slide":12,"title":"12","textShapes":7}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/83itgfml","slide":12,"name":"takeaway-title","text":"In Q2, digital and recurrent spending deepened across both geography and channel","textPreview":"In Q2, digital and recurrent spending deepened across both geography and channel","textChars":80,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":12,"name":"source-footer","text":"Source: Q2 FY2022 earnings release, quarter ended September 30, 2021.","textPreview":"Source: Q2 FY2022 earnings release, quarter ended September 30, 2021.","textChars":69,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/m94fu18j","slide":12,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":12,"text":"Q2 MIX","textPreview":"Q2 MIX","textChars":6,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":12,"text":"By geography, net revenue","textPreview":"By geography, net revenue","textChars":25,"textLines":1,"bbox":[56,155,420,28]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":12,"text":"By channel, net revenue","textPreview":"By channel, net revenue","textChars":23,"textLines":1,"bbox":[682,155,420,28]}
+{"kind":"shape","id":"sh/vixczed8","slide":12,"bbox":[56,438,1168,124]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":12,"text":"- Digital reached 91% of quarterly net revenue and 89% of net bookings - the structural shift continues.\n- The U.S./international split held near 60/40, consistent with the full-year FY2021 mix.","textPreview":"- Digital reached 91% of quarterly net revenue and 89% of net bookings - the structural shift continues. | - The U.S./international split...","textChars":194,"textLines":2,"bbox":[84,466,1080,70]}
+{"kind":"table","id":"tb/8nqxs72x","slide":12,"name":"","rows":3,"cols":3,"preview":"Geography | Q2 FY22 ($M) | Share","bbox":[56,195,500,154]}
+{"kind":"table","id":"tb/ulwval87","slide":12,"name":"","rows":3,"cols":3,"preview":"Channel | Q2 FY22 ($M) | Share","bbox":[682,195,542,154]}
+{"kind":"notes","id":"nt/mxc59i","slide":12,"text":""}
+{"kind":"slide","id":"sl/l7ng10","slide":13,"title":"13","textShapes":7}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":13,"name":"takeaway-title","text":"Mobile net revenue nearly doubled, led by Social Point's live-service titles","textPreview":"Mobile net revenue nearly doubled, led by Social Point's live-service titles","textChars":76,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":13,"name":"source-footer","text":"Source: Q2 FY2022 Form 10-Q. Mobile is reported within 'PC and other.'","textPreview":"Source: Q2 FY2022 Form 10-Q. Mobile is reported within 'PC and other.'","textChars":70,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/6tovahoz","slide":13,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":13,"text":"MOBILE GROWTH","textPreview":"MOBILE GROWTH","textChars":13,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":13,"text":"Mobile net revenue, Q2 FY2021 vs Q2 FY2022 ($M)","textPreview":"Mobile net revenue, Q2 FY2021 vs Q2 FY2022 ($M)","textChars":47,"textLines":1,"bbox":[56,136,700,22]}
+{"kind":"shape","id":"sh/dg7adsji","slide":13,"bbox":[56,160,700,430]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":13,"bbox":[790,160,434,430]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":13,"text":"Growth readout","textPreview":"Growth readout","textChars":14,"textLines":1,"bbox":[814,182,386,32]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":13,"text":"- Mobile net revenue grew 89% year over year, the fastest-growing platform in the quarter.\n- Growth was led by Social Point's live-service mobile portfolio and continued in-game spending.\n- Mobile deepens the recurrent-revenue mix and broadens reach beyond console and PC.","textPreview":"- Mobile net revenue grew 89% year over year, the fastest-growing platform in the quarter. | - Growth was led by Social Point's live-serv...","textChars":272,"textLines":3,"bbox":[814,232,370,300]}
+{"kind":"chart","id":"ch/ylc7u54z","slide":13,"name":"","chartType":"bar","bbox":[130,205,555,325]}
+{"kind":"notes","id":"nt/l7ng10","slide":13,"text":""}
+{"kind":"slide","id":"sl/2830uu","slide":14,"title":"14","textShapes":3}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":14,"text":"\"We are entering our strongest development pipeline ever.\"","textPreview":"\"We are entering our strongest development pipeline ever.\"","textChars":58,"textLines":1,"bbox":[94,150,1000,176]}
+{"kind":"shape","id":"sh/lwval87e","slide":14,"bbox":[94,372,190,4]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":14,"text":"- Strauss Zelnick, Chairman & CEO, on Take-Two's multi-year slate","textPreview":"- Strauss Zelnick, Chairman & CEO, on Take-Two's multi-year slate","textChars":65,"textLines":1,"bbox":[94,420,850,44]}
+{"kind":"notes","id":"nt/2830uu","slide":14,"text":""}
+{"kind":"slide","id":"sl/evr9p5","slide":15,"title":"15","textShapes":6}
+{"kind":"textbox","id":"sh/tovahoza","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1190,40,48,20]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":15,"name":"takeaway-title","text":"FY2021 was a record year, and H1 FY2022 shows a deliberate investment phase","textPreview":"FY2021 was a record year, and H1 FY2022 shows a deliberate investment phase","textChars":75,"textLines":1,"bbox":[56,50,1010,80]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":15,"name":"source-footer","text":"Source: FY2021 10-K; Q2 FY2022 earnings release.","textPreview":"Source: FY2021 10-K; Q2 FY2022 earnings release.","textChars":48,"textLines":1,"bbox":[56,662,1120,34]}
+{"kind":"shape","id":"sh/0fepkzup","slide":15,"bbox":[56,136,1168,1.2]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":15,"text":"CLOSING READOUT","textPreview":"CLOSING READOUT","textChars":15,"textLines":1,"bbox":[56,22,500,20]}
+{"kind":"shape","id":"sh/i9s36hcr","slide":15,"bbox":[56,166,1168,336]}
+{"kind":"textbox","id":"sh/bulwval8","slide":15,"text":"- FY2021 delivered record revenue ($3.37B), net income ($589M), and margins on a model now majority-recurrent.\n- The balance sheet - $2.7B in cash and investments, $912M operating cash flow - funds growth internally.\n- H1 FY2022 reflects deliberate investment ahead of the strongest pipeline in company history.","textPreview":"- FY2021 delivered record revenue ($3.37B), net income ($589M), and margins on a model now majority-recurrent. | - The balance sheet - $2...","textChars":311,"textLines":3,"bbox":[92,212,1040,180]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":15,"text":"Take-Two Interactive Software, Inc. - Nasdaq: TTWO","textPreview":"Take-Two Interactive Software, Inc. - Nasdaq: TTWO","textChars":50,"textLines":1,"bbox":[56,564,640,32]}
+{"kind":"notes","id":"nt/evr9p5","slide":15,"text":""}

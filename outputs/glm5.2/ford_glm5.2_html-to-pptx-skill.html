@@ -1,0 +1,709 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Economic Impact of Ford and the F-Series</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;color:#1F2A33;background:#e0e0e0}
+:root{
+  --green:#2E9E7B;--green-dk:#1E7A5E;--green-lt:#E8F5F0;--green-xlt:#F0FAF6;
+  --ink:#1F2A33;--slate:#4A5A66;--grey-lt:#F4F5F6;--grey-md:#D5D9DC;--grey-tx:#8A9499;
+  --gold:#C8A951;
+}
+.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:#fff;margin:20px auto;box-shadow:0 4px 30px rgba(0,0,0,.15)}
+.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--green)}
+.slide-title{font-size:27px;font-weight:700;line-height:1.3;color:var(--ink)}
+.slide-title-lg{font-size:38px;font-weight:700;line-height:1.25;color:var(--ink)}
+.sub-header{font-size:15px;font-weight:700;color:var(--ink);margin-top:14px;margin-bottom:6px}
+.body{font-size:14px;line-height:1.55;color:var(--slate)}
+.body-sm{font-size:13px;line-height:1.5;color:var(--slate)}
+.source{font-size:10px;color:var(--grey-tx);line-height:1.5}
+.note{font-size:10px;color:var(--grey-tx);line-height:1.45;font-style:italic}
+.stat{font-size:26px;font-weight:700;color:var(--green)}
+.stat-sm{font-size:20px;font-weight:700;color:var(--green)}
+.stat-lg{font-size:42px;font-weight:700;color:var(--green)}
+.bold{font-weight:700;color:var(--ink)}
+.green-bold{font-weight:700;color:var(--green)}
+
+/* Sidebar layout */
+.sidebar{position:absolute;top:0;left:0;width:600px;height:1080px;background:var(--green)}
+.sidebar-narrow{width:440px}
+.content-right{position:absolute;top:0;left:600px;width:1320px;height:1080px}
+.content-right-narrow{left:440px;width:1480px}
+
+/* Section nav */
+.sec-nav-title{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.55);margin-bottom:28px;padding:0 50px}
+.sec-nav-item{font-size:20px;padding:18px 50px;border-bottom:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.38);font-weight:400}
+.sec-nav-item.active{color:#fff;font-weight:700;background:rgba(255,255,255,.06)}
+
+/* Icon square */
+.icon-sq{width:52px;height:52px;background:var(--green);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.icon-sq.grey{background:var(--grey-md)}
+.icon-sq svg{width:28px;height:28px}
+
+/* Chart helpers */
+.chart-label{font-size:11px;fill:var(--slate)}
+.chart-value{font-size:12px;fill:var(--ink);font-weight:700}
+.chart-step{font-size:10px;fill:var(--slate);text-anchor:middle}
+.axis-text{font-size:10px;fill:var(--grey-tx)}
+.bracket-label{font-size:11px;fill:var(--green-dk);font-weight:700}
+
+/* Comparison bars */
+.cmp-row{display:flex;align-items:center;gap:12px;margin-bottom:7px}
+.cmp-name{width:200px;font-size:13px;color:var(--ink);text-align:right;font-weight:500}
+.cmp-track{flex:1;height:26px;background:var(--grey-lt);border-radius:3px;position:relative}
+.cmp-fill{height:100%;border-radius:3px}
+.cmp-fill.hero{background:var(--green)}
+.cmp-fill.grey{background:#B8C0C4}
+.cmp-val{width:70px;font-size:13px;font-weight:700;color:var(--ink)}
+.cmp-mult{width:60px;font-size:12px;color:var(--grey-tx);text-align:center}
+
+/* Waterfall bar */
+.wf-bar{position:absolute;border-radius:2px}
+.wf-connector{position:absolute;border-top:1.5px dashed var(--grey-md);height:0}
+
+/* Number badge */
+.num-badge{width:44px;height:44px;background:var(--green);color:#fff;font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;border-radius:4px}
+
+/* Equation box */
+.eq-box{background:#fff;border:2px solid var(--green);border-radius:8px;padding:18px 24px;text-align:center}
+.eq-op{font-size:36px;font-weight:300;color:var(--green);display:flex;align-items:center;justify-content:center}
+
+/* Image area */
+.img-area{position:relative;overflow:hidden}
+.img-caption{position:absolute;bottom:12px;left:14px;font-size:10px;color:rgba(255,255,255,.7);background:rgba(0,0,0,.3);padding:3px 8px;border-radius:3px}
+</style>
+</head>
+<body>
+
+<!-- ===== SLIDE 1: COVER ===== -->
+<section class="slide">
+  <div class="sidebar" style="display:flex;flex-direction:column;justify-content:space-between;padding:80px 60px">
+    <div>
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:3px;color:rgba(255,255,255,.6);margin-bottom:40px">BCG Report · September 2020</div>
+      <h1 style="font-size:42px;font-weight:700;color:#fff;line-height:1.2;margin-bottom:20px">The Economic<br>Impact of Ford<br>and the F-Series</h1>
+      <div style="width:60px;height:4px;background:rgba(255,255,255,.4);margin-top:24px"></div>
+    </div>
+    <div style="font-size:14px;color:rgba(255,255,255,.7);font-weight:600;letter-spacing:1px">Ford &nbsp;|&nbsp; BCG</div>
+  </div>
+  <div class="content-right img-area">
+    <svg viewBox="0 0 1320 1080" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs>
+        <linearGradient id="cv-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3D5A6B"/><stop offset="45%" stop-color="#6B8A9E"/><stop offset="100%" stop-color="#B8CCD8"/></linearGradient>
+        <linearGradient id="cv-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7A8A5A"/><stop offset="100%" stop-color="#4A5A3A"/></linearGradient>
+      </defs>
+      <rect width="1320" height="1080" fill="url(#cv-sky)"/>
+      <polygon points="0,620 180,380 360,540 560,320 760,470 960,360 1160,480 1320,420 1320,720 0,720" fill="#5A6B4A" opacity=".5"/>
+      <polygon points="0,700 140,520 320,620 500,470 680,570 880,490 1080,560 1320,510 1320,780 0,780" fill="#3A4A3A" opacity=".4"/>
+      <rect y="720" width="1320" height="360" fill="url(#cv-ground)"/>
+      <ellipse cx="660" cy="760" rx="200" ry="10" fill="#000" opacity=".2"/>
+      <!-- Truck silhouette -->
+      <g transform="translate(440,620)">
+        <path d="M30,80 L30,140 L210,140 L210,80 L195,80 L195,72 L45,72 L45,80 Z" fill="#2E9E7B"/>
+        <path d="M210,80 L210,140 L330,140 L330,40 L308,20 L250,20 L222,40 L210,52 Z" fill="#2E9E7B"/>
+        <path d="M232,40 L298,40 L316,58 L232,58 Z" fill="#1E7A5E" opacity=".85"/>
+        <line x1="260" y1="58" x2="260" y2="140" stroke="#1E7A5E" stroke-width="1.5"/>
+        <circle cx="80" cy="142" r="24" fill="#1F2A33"/><circle cx="80" cy="142" r="13" fill="#4A5A66"/><circle cx="80" cy="142" r="6" fill="#8A9499"/>
+        <circle cx="280" cy="142" r="24" fill="#1F2A33"/><circle cx="280" cy="142" r="13" fill="#4A5A66"/><circle cx="280" cy="142" r="6" fill="#8A9499"/>
+      </g>
+    </svg>
+    <div class="img-caption">Image: Ford</div>
+  </div>
+</section>
+
+<!-- ===== SLIDE 2: CONTEXT ===== -->
+<section class="slide">
+  <div class="sidebar" style="padding:70px 55px;overflow:hidden">
+    <svg viewBox="0 0 600 1080" preserveAspectRatio="xMidYMid slice" style="position:absolute;top:0;left:0;width:100%;height:100%;opacity:.15">
+      <rect width="600" height="1080" fill="url(#cv-sky)"/>
+      <polygon points="0,700 120,500 300,600 500,450 600,520 600,1080 0,1080" fill="#fff" opacity=".3"/>
+    </svg>
+    <div style="position:relative;z-index:2">
+      <div class="eyebrow" style="color:rgba(255,255,255,.7);margin-bottom:12px">Context</div>
+      <h2 class="slide-title-lg" style="color:#fff;margin-bottom:30px;font-size:32px">Context for this<br>document</h2>
+      <div class="sub-header" style="color:#fff">Summary of the study</div>
+      <p style="font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.85);margin-bottom:18px">BCG evaluated the importance of the F-Series and Ford to the US economy through the lenses of employment, GDP, and manufacturing impact, as well as through comparisons to other US products and companies.</p>
+      <div class="sub-header" style="color:#fff">Approach</div>
+      <p style="font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.85);margin-bottom:14px">BCG evaluated the impact of the F-Series and Ford across four dimensions:</p>
+      <ol style="font-size:13px;line-height:1.7;color:rgba(255,255,255,.85);padding-left:20px">
+        <li>Employment impact at a national and select regional levels</li>
+        <li>Economic impact at a national and select regional levels</li>
+        <li>Ford's current and historical US manufacturing presence</li>
+        <li>Product usage illustrating how the F-Series and Ford support Americans</li>
+      </ol>
+      <p class="source" style="color:rgba(255,255,255,.5);margin-top:24px">Source: BCG analysis.</p>
+    </div>
+  </div>
+  <div class="content-right img-area">
+    <svg viewBox="0 0 1320 1080" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs><linearGradient id="ctx-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5A7A8A"/><stop offset="60%" stop-color="#9AB0BC"/><stop offset="100%" stop-color="#C8D8E0"/></linearGradient></defs>
+      <rect width="1320" height="1080" fill="url(#ctx-sky)"/>
+      <polygon points="0,500 200,300 400,420 600,250 800,380 1000,310 1200,400 1320,360 1320,680 0,680" fill="#5A6B4A" opacity=".4"/>
+      <polygon points="0,600 160,450 320,540 480,400 640,500 800,430 960,490 1120,460 1320,500 1320,750 0,750" fill="#3A4A3A" opacity=".35"/>
+      <rect y="680" width="1320" height="400" fill="#6A7A4A" opacity=".5"/>
+      <ellipse cx="700" cy="720" rx="180" ry="8" fill="#000" opacity=".15"/>
+      <g transform="translate(480,580)">
+        <path d="M30,80 L30,140 L210,140 L210,80 L195,80 L195,72 L45,72 L45,80 Z" fill="#2E9E7B"/>
+        <path d="M210,80 L210,140 L330,140 L330,40 L308,20 L250,20 L222,40 L210,52 Z" fill="#2E9E7B"/>
+        <path d="M232,40 L298,40 L316,58 L232,58 Z" fill="#1E7A5E" opacity=".85"/>
+        <circle cx="80" cy="142" r="24" fill="#1F2A33"/><circle cx="80" cy="142" r="13" fill="#4A5A66"/>
+        <circle cx="280" cy="142" r="24" fill="#1F2A33"/><circle cx="280" cy="142" r="13" fill="#4A5A66"/>
+      </g>
+    </svg>
+    <div class="img-caption">Image: Ford</div>
+  </div>
+</section>
+
+<!-- ===== SLIDE 3: KEY FINDINGS ===== -->
+<section class="slide">
+  <div class="sidebar" style="padding:70px 50px;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+    <svg viewBox="0 0 600 1080" preserveAspectRatio="xMidYMid slice" style="position:absolute;top:0;left:0;width:100%;height:100%;opacity:.12">
+      <rect width="600" height="1080" fill="#1E7A5E"/>
+      <polygon points="0,600 120,400 300,500 500,350 600,420 600,1080 0,1080" fill="#fff" opacity=".15"/>
+    </svg>
+    <div style="position:relative;z-index:2">
+      <div class="eyebrow" style="color:rgba(255,255,255,.7);margin-bottom:16px">Key findings</div>
+      <h2 style="font-size:26px;font-weight:700;color:#fff;line-height:1.3">Our study has uncovered several key economic and employment impacts of Ford and its F-Series production</h2>
+    </div>
+  </div>
+  <div class="content-right" style="background:var(--grey-lt);padding:60px 70px;display:flex;flex-direction:column">
+    <!-- Icon row 1 -->
+    <div style="display:flex;gap:24px;align-items:flex-start;padding-bottom:28px;border-bottom:1px solid var(--grey-md)">
+      <div class="icon-sq"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
+      <div style="flex:1">
+        <div style="font-size:15px;font-weight:700;color:var(--ink);margin-bottom:12px">Economic and employment impact</div>
+        <div style="font-size:14px;line-height:1.7;color:var(--slate)">
+          <span class="stat-sm">13 to 14</span> US jobs are supported for each direct Ford F-Series employee¹<br>
+          This equates to <span class="green-bold">~500,000</span> total jobs attributable to the F-Series<br>
+          The F-Series contributes approximately <span class="green-bold">~$49 billion</span> to US GDP, including multiplier effects²<br>
+          F-Series trucks are used by and support up to <span class="green-bold">13 million</span> Americans in their daily work
+        </div>
+      </div>
+    </div>
+    <!-- Icon row 2 -->
+    <div style="display:flex;gap:24px;align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--grey-md)">
+      <div class="icon-sq grey"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 20h20M4 20V8l5-3 5 3v12M14 20V12l4-2 4 2v8"/></svg></div>
+      <div style="flex:1">
+        <div style="font-size:15px;font-weight:700;color:var(--grey-tx);margin-bottom:6px">Manufacturing impact</div>
+        <div style="font-size:13px;color:var(--grey-tx);font-style:italic">Detail on later slides</div>
+      </div>
+    </div>
+    <!-- Icon row 3 -->
+    <div style="display:flex;gap:24px;align-items:flex-start;padding-top:24px">
+      <div class="icon-sq grey"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div>
+      <div style="flex:1">
+        <div style="font-size:15px;font-weight:700;color:var(--grey-tx);margin-bottom:6px">Usage impact</div>
+        <div style="font-size:13px;color:var(--grey-tx);font-style:italic">Detail on later slides</div>
+      </div>
+    </div>
+    <div style="margin-top:auto;padding-top:20px">
+      <p class="source">Source: BCG analysis.<br>¹Includes dealership employment and impact on local communities.<br>²Multiplier effects include after-sales services and community GDP impact driven by employee respending.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SLIDE 4: SUMMARY MFG/USAGE ===== -->
+<section class="slide" style="padding:70px 80px">
+  <div class="eyebrow" style="margin-bottom:10px">Summary</div>
+  <h2 class="slide-title" style="margin-bottom:40px">Manufacturing leadership and unmatched usage reinforce the F-Series' impact</h2>
+  <div style="display:flex;gap:0;height:780px">
+    <!-- Column 1 -->
+    <div style="flex:1;padding-right:50px">
+      <div style="display:flex;gap:16px;align-items:center;margin-bottom:28px">
+        <div class="icon-sq"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 20h20M4 20V8l5-3 5 3v12M14 20V12l4-2 4 2v8M8 12h2M8 16h2"/></svg></div>
+        <div style="font-size:18px;font-weight:700;color:var(--ink)">Manufacturing impact</div>
+      </div>
+      <ul style="list-style:none;font-size:14.5px;line-height:1.6;color:var(--slate)">
+        <li style="margin-bottom:20px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>Ford assembled <span class="bold">2x</span> as many full-size pickups <span class="bold">in the US</span> as any competitor in 2019</li>
+        <li style="margin-bottom:20px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>Ford is the leading US auto manufacturer — responsible for <span class="bold">one in five</span> vehicles assembled <span class="bold">domestically</span></li>
+        <li style="margin-bottom:20px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>Ford is a <span class="bold">leader</span> in automotive innovation in terms of <span class="bold">patent quality</span> and <span class="bold">recency</span></li>
+        <li style="padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>The F-150 is the <span class="bold">most American-made</span> full-size pickup truck (based on an external study)</li>
+      </ul>
+    </div>
+    <!-- Vertical rule -->
+    <div style="width:1px;background:var(--grey-md)"></div>
+    <!-- Column 2 -->
+    <div style="flex:1;padding-left:50px">
+      <div style="display:flex;gap:16px;align-items:center;margin-bottom:28px">
+        <div class="icon-sq"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 13l2-6h14l2 6M3 13v6h18v-6M3 13h18M7 19v-3M17 19v-3"/></svg></div>
+        <div style="font-size:18px;font-weight:700;color:var(--ink)">Usage impact</div>
+      </div>
+      <ul style="list-style:none;font-size:14.5px;line-height:1.6;color:var(--slate)">
+        <li style="margin-bottom:14px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>The F-Series is <span class="bold">among the most valuable consumer products</span> in the US</li>
+        <li style="margin-bottom:14px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>The F-Series is the <span class="bold">most popular vehicle</span> on the road in the US today…</li>
+        <li style="margin-bottom:14px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>…and the F-Series is the <span class="bold">highest-selling</span> vehicle in the US over the last <span class="bold">ten years</span></li>
+        <li style="margin-bottom:14px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>The F-Series is the <span class="bold">best-selling pickup</span> truck in the world over the last <span class="bold">ten years</span></li>
+        <li style="margin-bottom:14px;padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>The F-150 is the most popular vehicle on the road in <span class="bold">39 of 50 US</span> states</li>
+        <li style="padding-left:18px;position:relative"><span style="position:absolute;left:0;top:0;width:6px;height:6px;background:var(--green);border-radius:50%;margin-top:8px"></span>Ford is the <span class="bold">most popular</span> pickup truck in <span class="bold">75%</span> of commercial vocations</li>
+      </ul>
+    </div>
+  </div>
+  <p class="source" style="position:absolute;bottom:30px;left:80px">Source: BCG analysis.</p>
+</section>
+
+<!-- ===== SLIDE 5: CONTENTS ===== -->
+<section class="slide" style="background:var(--green);padding:80px">
+  <div class="eyebrow" style="color:rgba(255,255,255,.6);margin-bottom:12px">Report contents</div>
+  <h2 style="font-size:34px;font-weight:700;color:#fff;margin-bottom:50px">Contents of this report</h2>
+  <div style="display:flex;gap:30px">
+    <!-- Tile 1 -->
+    <div style="flex:1;position:relative">
+      <div style="position:relative;height:380px;border-radius:8px;overflow:hidden;background:#3a5a4a">
+        <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;opacity:.6">
+          <rect width="300" height="380" fill="#1E7A5E"/>
+          <polygon points="0,200 80,120 160,170 240,100 300,140 300,380 0,380" fill="#fff" opacity=".15"/>
+          <rect y="260" width="300" height="120" fill="#000" opacity=".15"/>
+        </svg>
+        <div class="num-badge" style="position:absolute;top:16px;left:16px">1</div>
+      </div>
+      <div style="font-size:17px;font-weight:700;color:#fff;margin-top:18px;text-align:center">Employment impact</div>
+    </div>
+    <!-- Tile 2 -->
+    <div style="flex:1;position:relative">
+      <div style="position:relative;height:380px;border-radius:8px;overflow:hidden">
+        <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;opacity:.6">
+          <rect width="300" height="380" fill="#1E7A5E"/>
+          <rect x="40" y="80" width="100" height="200" fill="#fff" opacity=".12"/>
+          <rect x="160" y="120" width="100" height="160" fill="#fff" opacity=".1"/>
+          <rect y="280" width="300" height="100" fill="#000" opacity=".15"/>
+        </svg>
+        <div class="num-badge" style="position:absolute;top:16px;left:16px">2</div>
+      </div>
+      <div style="font-size:17px;font-weight:700;color:#fff;margin-top:18px;text-align:center">GDP impact</div>
+    </div>
+    <!-- Tile 3 -->
+    <div style="flex:1;position:relative">
+      <div style="position:relative;height:380px;border-radius:8px;overflow:hidden">
+        <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;opacity:.6">
+          <rect width="300" height="380" fill="#1E7A5E"/>
+          <rect x="60" y="100" width="180" height="140" fill="#fff" opacity=".12"/>
+          <rect x="80" y="60" width="30" height="60" fill="#fff" opacity=".1"/>
+          <rect y="280" width="300" height="100" fill="#000" opacity=".15"/>
+        </svg>
+        <div class="num-badge" style="position:absolute;top:16px;left:16px">3</div>
+      </div>
+      <div style="font-size:17px;font-weight:700;color:#fff;margin-top:18px;text-align:center">Manufacturing impact</div>
+    </div>
+    <!-- Tile 4 -->
+    <div style="flex:1;position:relative">
+      <div style="position:relative;height:380px;border-radius:8px;overflow:hidden">
+        <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;opacity:.6">
+          <rect width="300" height="380" fill="#1E7A5E"/>
+          <polygon points="0,220 100,160 200,200 300,150 300,380 0,380" fill="#fff" opacity=".15"/>
+          <rect y="280" width="300" height="100" fill="#000" opacity=".15"/>
+        </svg>
+        <div class="num-badge" style="position:absolute;top:16px;left:16px">4</div>
+      </div>
+      <div style="font-size:17px;font-weight:700;color:#fff;margin-top:18px;text-align:center">Usage impact</div>
+    </div>
+  </div>
+  <div style="position:absolute;bottom:30px;left:80px;font-size:11px;color:rgba(255,255,255,.5)">Images: Ford.</div>
+</section>
+
+<!-- ===== SLIDE 6: SECTION - EMPLOYMENT ===== -->
+<section class="slide">
+  <div class="sidebar" style="padding:0">
+    <div class="sec-nav-title" style="padding-top:70px">Report sections</div>
+    <div class="sec-nav-item active">Employment impact</div>
+    <div class="sec-nav-item">GDP impact</div>
+    <div class="sec-nav-item">Manufacturing impact</div>
+    <div class="sec-nav-item">Usage impact</div>
+    <div style="position:absolute;bottom:60px;left:50px;font-size:12px;color:rgba(255,255,255,.4)">Ford | BCG</div>
+  </div>
+  <div class="content-right img-area">
+    <svg viewBox="0 0 1320 1080" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs><linearGradient id="fact-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6A7A8A"/><stop offset="100%" stop-color="#A8B8C4"/></linearGradient></defs>
+      <rect width="1320" height="1080" fill="url(#fact-sky)"/>
+      <!-- Factory buildings -->
+      <rect x="100" y="450" width="280" height="400" fill="#4A5A6A" opacity=".7"/>
+      <rect x="420" y="380" width="220" height="470" fill="#3A4A5A" opacity=".7"/>
+      <rect x="680" y="420" width="320" height="430" fill="#4A5A6A" opacity=".7"/>
+      <rect x="1040" y="350" width="200" height="500" fill="#3A4A5A" opacity=".7"/>
+      <!-- Smokestacks -->
+      <rect x="480" y="280" width="30" height="120" fill="#3A4A5A" opacity=".7"/>
+      <rect x="540" y="300" width="30" height="100" fill="#3A4A5A" opacity=".7"/>
+      <!-- Windows -->
+      <g opacity=".3" fill="#FFD700">
+        <rect x="120" y="480" width="20" height="20"/><rect x="160" y="480" width="20" height="20"/><rect x="200" y="480" width="20" height="20"/><rect x="240" y="480" width="20" height="20"/>
+        <rect x="120" y="520" width="20" height="20"/><rect x="160" y="520" width="20" height="20"/><rect x="200" y="520" width="20" height="20"/><rect x="240" y="520" width="20" height="20"/>
+        <rect x="700" y="450" width="20" height="20"/><rect x="740" y="450" width="20" height="20"/><rect x="780" y="450" width="20" height="20"/><rect x="820" y="450" width="20" height="20"/>
+      </g>
+      <rect y="850" width="1320" height="230" fill="#2A3A4A" opacity=".5"/>
+    </svg>
+    <div class="img-caption">Image: Ford</div>
+  </div>
+</section>
+
+<!-- ===== SLIDE 7: F-SERIES JOBS WATERFALL ===== -->
+<section class="slide" style="padding:60px 70px">
+  <div class="eyebrow" style="margin-bottom:8px">F-Series</div>
+  <h2 class="slide-title" style="margin-bottom:24px">The F-Series supports ~500,000 American jobs, representing ~13–14 jobs for every direct Ford employee</h2>
+  <div style="display:flex;gap:30px">
+    <!-- Chart area -->
+    <div style="width:1180px">
+      <div style="font-size:12px;color:var(--grey-tx);margin-bottom:6px;font-weight:600">US jobs attributable to the F-Series (thousands)</div>
+      <svg viewBox="0 0 1200 620" style="width:100%;height:auto">
+        <!-- Y-axis gridlines -->
+        <g stroke="#E8ECEC" stroke-width="1">
+          <line x1="100" y1="80" x2="1160" y2="80"/><line x1="100" y1="160" x2="1160" y2="160"/>
+          <line x1="100" y1="240" x2="1160" y2="240"/><line x1="100" y1="320" x2="1160" y2="320"/>
+          <line x1="100" y1="400" x2="1160" y2="400"/><line x1="100" y1="480" x2="1160" y2="480"/>
+        </g>
+        <!-- Y-axis labels -->
+        <g class="axis-text" text-anchor="end">
+          <text x="90" y="84">550</text><text x="90" y="164">440</text><text x="90" y="244">330</text>
+          <text x="90" y="324">220</text><text x="90" y="404">110</text><text x="90" y="484">0</text>
+        </g>
+        <!-- Brackets -->
+        <g stroke="#2E9E7B" stroke-width="2" fill="none">
+          <path d="M160,62 L160,55 L460,55 L460,62"/>
+          <path d="M580,62 L580,55 L960,55 L960,62"/>
+          <path d="M1000,62 L1000,55 L1100,55 L1100,62"/>
+        </g>
+        <g class="bracket-label" text-anchor="middle">
+          <text x="310" y="48">Mfg &amp; Corporate: Job creation — 9–10x manufacturing multiple</text>
+          <text x="770" y="48">Dealers: Job creation</text>
+          <text x="1050" y="48">13–14x total</text>
+        </g>
+        <!-- Bars (scale: 400/550=0.727) -->
+        <!-- Direct: 0→37 -->
+        <rect x="160" y="453" width="100" height="27" fill="#2E9E7B" rx="2"/>
+        <text x="210" y="445" class="chart-value" text-anchor="middle">~37</text>
+        <line x1="260" y1="453" x2="300" y2="453" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Suppliers: 37→214 -->
+        <rect x="300" y="324" width="100" height="129" fill="#2E9E7B" rx="2"/>
+        <text x="350" y="316" class="chart-value" text-anchor="middle">~177</text>
+        <line x1="400" y1="324" x2="440" y2="324" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Community (suppliers): 214→359 -->
+        <rect x="440" y="219" width="100" height="105" fill="#5CB89A" rx="2"/>
+        <text x="490" y="211" class="chart-value" text-anchor="middle">~138–153</text>
+        <line x1="540" y1="219" x2="580" y2="219" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Dealers: 359→432 -->
+        <rect x="580" y="166" width="100" height="53" fill="#2E9E7B" rx="2"/>
+        <text x="630" y="158" class="chart-value" text-anchor="middle">~73</text>
+        <line x1="680" y1="166" x2="720" y2="166" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Community (dealer suppliers): 432→474 -->
+        <rect x="720" y="135" width="100" height="31" fill="#5CB89A" rx="2"/>
+        <text x="770" y="127" class="chart-value" text-anchor="middle">~39–45</text>
+        <line x1="820" y1="135" x2="860" y2="135" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Dealer add: 474→490 -->
+        <rect x="860" y="124" width="100" height="12" fill="#2E9E7B" rx="2"/>
+        <text x="910" y="116" class="chart-value" text-anchor="middle">~16</text>
+        <line x1="960" y1="124" x2="1000" y2="124" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Total: 0→490 -->
+        <rect x="1000" y="124" width="100" height="356" fill="#1E7A5E" rx="2"/>
+        <text x="1050" y="116" class="chart-value" text-anchor="middle">~480–500</text>
+        <!-- X-axis -->
+        <line x1="100" y1="480" x2="1160" y2="480" stroke="#1F2A33" stroke-width="1.5"/>
+        <!-- Step labels -->
+        <g class="chart-step">
+          <text x="210" y="500">Direct</text>
+          <text x="350" y="500">Suppliers</text>
+          <text x="490" y="497">Community</text><text x="490" y="510">jobs (suppliers)</text>
+          <text x="630" y="500">Dealers</text>
+          <text x="770" y="497">Community jobs</text><text x="770" y="510">(dealer suppliers)</text>
+          <text x="910" y="500">Dealer add</text>
+          <text x="1050" y="500" font-weight="700" fill="#1F2A33">Total</text>
+        </g>
+        <!-- Example jobs row -->
+        <line x1="100" y1="530" x2="1160" y2="530" stroke="#D5D9DC" stroke-width="1"/>
+        <text x="100" y="550" font-size="11" fill="#8A9499" font-weight="700">E.g.</text>
+        <g font-size="10" fill="#4A5A66" text-anchor="middle">
+          <text x="280" y="550">F-Series assembly line</text><text x="280" y="563">staff member, Ford engineer</text>
+          <text x="490" y="550">F-Series supplier machinist,</text><text x="490" y="563">community nurse</text>
+          <text x="700" y="550">Dealer sales staff,</text><text x="700" y="563">vehicle technician</text>
+          <text x="910" y="550">Dealer's accountant,</text><text x="910" y="563">community teacher</text>
+        </g>
+      </svg>
+    </div>
+    <!-- Image area -->
+    <div style="width:560px" class="img-area" >
+      <svg viewBox="0 0 560 800" preserveAspectRatio="xMidYMid slice" style="width:100%;height:800px;border-radius:8px">
+        <defs><linearGradient id="fsj-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5A7A8A"/><stop offset="100%" stop-color="#9AB0BC"/></linearGradient></defs>
+        <rect width="560" height="800" fill="url(#fsj-bg)"/>
+        <polygon points="0,500 120,350 280,420 440,300 560,360 560,800 0,800" fill="#4A5A4A" opacity=".4"/>
+        <rect y="600" width="560" height="200" fill="#5A6B4A" opacity=".4"/>
+        <g transform="translate(120,460)">
+          <path d="M30,80 L30,140 L210,140 L210,80 L195,80 L195,72 L45,72 L45,80 Z" fill="#2E9E7B"/>
+          <path d="M210,80 L210,140 L330,140 L330,40 L308,20 L250,20 L222,40 L210,52 Z" fill="#2E9E7B"/>
+          <path d="M232,40 L298,40 L316,58 L232,58 Z" fill="#1E7A5E" opacity=".85"/>
+          <circle cx="80" cy="142" r="24" fill="#1F2A33"/><circle cx="80" cy="142" r="13" fill="#4A5A66"/>
+          <circle cx="280" cy="142" r="24" fill="#1F2A33"/><circle cx="280" cy="142" r="13" fill="#4A5A66"/>
+        </g>
+      </svg>
+      <div class="img-caption">Image: Ford</div>
+    </div>
+  </div>
+  <p class="source" style="position:absolute;bottom:20px;left:70px;right:70px">Sources: Bureau of Labor Statistics (2019); F-Series supplier spending (2019); F-Series P&amp;L (2019); F-Series plant-level costs and headcounts (2019); RIMS II ratios (2012 and 2017); Ford government relations (2019); public dealer reports; BCG analysis; image: Ford. Note: Dealers attributable to F-Series sales are based on state-level F-Series sales volume. Jobs supported exclude any employment impact through truck usage or employment impact resulting from taxes paid.</p>
+</section>
+
+<!-- ===== SLIDE 8: FORD JOBS WATERFALL ===== -->
+<section class="slide" style="padding:60px 70px">
+  <div class="eyebrow" style="margin-bottom:8px">Ford</div>
+  <h2 class="slide-title" style="margin-bottom:24px">Ford USA supports ~1 million American jobs, representing ~11–12 jobs for every direct Ford employee</h2>
+  <div style="display:flex;gap:30px">
+    <div style="width:1180px">
+      <div style="font-size:12px;color:var(--grey-tx);margin-bottom:6px;font-weight:600">US jobs attributable to Ford USA (thousands)</div>
+      <svg viewBox="0 0 1200 620" style="width:100%;height:auto">
+        <g stroke="#E8ECEC" stroke-width="1">
+          <line x1="100" y1="80" x2="1160" y2="80"/><line x1="100" y1="160" x2="1160" y2="160"/>
+          <line x1="100" y1="240" x2="1160" y2="240"/><line x1="100" y1="320" x2="1160" y2="320"/>
+          <line x1="100" y1="400" x2="1160" y2="400"/><line x1="100" y1="480" x2="1160" y2="480"/>
+        </g>
+        <g class="axis-text" text-anchor="end">
+          <text x="90" y="84">1,100</text><text x="90" y="164">880</text><text x="90" y="244">660</text>
+          <text x="90" y="324">440</text><text x="90" y="404">220</text><text x="90" y="484">0</text>
+        </g>
+        <!-- Brackets (scale: 400/1100=0.364) -->
+        <g stroke="#2E9E7B" stroke-width="2" fill="none">
+          <path d="M160,62 L160,55 L460,55 L460,62"/>
+          <path d="M580,62 L580,55 L960,55 L960,62"/>
+          <path d="M1000,62 L1000,55 L1100,55 L1100,62"/>
+        </g>
+        <g class="bracket-label" text-anchor="middle">
+          <text x="310" y="48">Mfg &amp; Corporate: 8–9x manufacturing multiple</text>
+          <text x="770" y="48">Dealers: Job creation</text>
+          <text x="1050" y="48">11–12x total</text>
+        </g>
+        <!-- Direct: 0→87 -->
+        <rect x="160" y="448" width="100" height="32" fill="#2E9E7B" rx="2"/>
+        <text x="210" y="440" class="chart-value" text-anchor="middle">~87</text>
+        <line x1="260" y1="448" x2="300" y2="448" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Suppliers: 87→425 -->
+        <rect x="300" y="325" width="100" height="123" fill="#2E9E7B" rx="2"/>
+        <text x="350" y="317" class="chart-value" text-anchor="middle">~338</text>
+        <line x1="400" y1="325" x2="440" y2="325" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Community (suppliers): 425→712 -->
+        <rect x="440" y="221" width="100" height="104" fill="#5CB89A" rx="2"/>
+        <text x="490" y="213" class="chart-value" text-anchor="middle">~271–304</text>
+        <line x1="540" y1="221" x2="580" y2="221" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Dealers: 712→890 -->
+        <rect x="580" y="156" width="100" height="65" fill="#2E9E7B" rx="2"/>
+        <text x="630" y="148" class="chart-value" text-anchor="middle">~178</text>
+        <line x1="680" y1="156" x2="720" y2="156" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Community (dealer suppliers): 890→998 -->
+        <rect x="720" y="117" width="100" height="39" fill="#5CB89A" rx="2"/>
+        <text x="770" y="109" class="chart-value" text-anchor="middle">~98–118</text>
+        <line x1="820" y1="117" x2="860" y2="117" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Dealer add: 998→1038 -->
+        <rect x="860" y="102" width="100" height="15" fill="#2E9E7B" rx="2"/>
+        <text x="910" y="94" class="chart-value" text-anchor="middle">~40</text>
+        <line x1="960" y1="102" x2="1000" y2="102" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <!-- Total: 0→1038 -->
+        <rect x="1000" y="102" width="100" height="378" fill="#1E7A5E" rx="2"/>
+        <text x="1050" y="94" class="chart-value" text-anchor="middle">~1,010–1,060</text>
+        <line x1="100" y1="480" x2="1160" y2="480" stroke="#1F2A33" stroke-width="1.5"/>
+        <g class="chart-step">
+          <text x="210" y="500">Direct</text>
+          <text x="350" y="500">Suppliers</text>
+          <text x="490" y="497">Community</text><text x="490" y="510">jobs (suppliers)</text>
+          <text x="630" y="500">Dealers</text>
+          <text x="770" y="497">Community jobs</text><text x="770" y="510">(dealer suppliers)</text>
+          <text x="910" y="500">Dealer add</text>
+          <text x="1050" y="500" font-weight="700" fill="#1F2A33">Total</text>
+        </g>
+        <line x1="100" y1="530" x2="1160" y2="530" stroke="#D5D9DC" stroke-width="1"/>
+        <text x="100" y="550" font-size="11" fill="#8A9499" font-weight="700">E.g.</text>
+        <g font-size="10" fill="#4A5A66" text-anchor="middle">
+          <text x="280" y="550">Ford assembly line</text><text x="280" y="563">staff member, Ford engineer</text>
+          <text x="490" y="550">Ford supplier machinist,</text><text x="490" y="563">community nurse</text>
+          <text x="700" y="550">Dealer sales staff,</text><text x="700" y="563">vehicle technician</text>
+          <text x="910" y="550">Dealer's accountant,</text><text x="910" y="563">community teacher</text>
+        </g>
+      </svg>
+    </div>
+    <div style="width:560px" class="img-area">
+      <svg viewBox="0 0 560 800" preserveAspectRatio="xMidYMid slice" style="width:100%;height:800px;border-radius:8px">
+        <defs><linearGradient id="fj-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6A7A8A"/><stop offset="100%" stop-color="#A8B8C4"/></linearGradient></defs>
+        <rect width="560" height="800" fill="url(#fj-bg)"/>
+        <rect x="60" y="300" width="180" height="300" fill="#4A5A6A" opacity=".6"/>
+        <rect x="280" y="240" width="140" height="360" fill="#3A4A5A" opacity=".6"/>
+        <rect x="440" y="280" width="100" height="320" fill="#4A5A6A" opacity=".6"/>
+        <rect x="320" y="180" width="20" height="70" fill="#3A4A5A" opacity=".6"/>
+        <rect y="600" width="560" height="200" fill="#2A3A4A" opacity=".4"/>
+      </svg>
+      <div class="img-caption">Image: Ford</div>
+    </div>
+  </div>
+  <p class="source" style="position:absolute;bottom:20px;left:70px;right:70px">Sources: Bureau of Labor Statistics (2019); Ford US supplier spending (2019); Ford US P&amp;L (2019); RIMS II ratios (2012 and 2017); Ford government relations (2019); public dealer reports; BCG analysis; image: Ford.</p>
+</section>
+
+<!-- ===== SLIDE 9: SECTION - GDP ===== -->
+<section class="slide">
+  <div class="sidebar" style="padding:0">
+    <div class="sec-nav-title" style="padding-top:70px">Report sections</div>
+    <div class="sec-nav-item">Employment impact</div>
+    <div class="sec-nav-item active">GDP impact</div>
+    <div class="sec-nav-item">Manufacturing impact</div>
+    <div class="sec-nav-item">Usage impact</div>
+    <div style="position:absolute;bottom:60px;left:50px;font-size:12px;color:rgba(255,255,255,.4)">Ford | BCG</div>
+  </div>
+  <div class="content-right img-area">
+    <svg viewBox="0 0 1320 1080" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs><linearGradient id="asm-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3A4A5A"/><stop offset="100%" stop-color="#5A6A7A"/></linearGradient></defs>
+      <rect width="1320" height="1080" fill="url(#asm-bg)"/>
+      <!-- Assembly line -->
+      <rect x="0" y="600" width="1320" height="20" fill="#2A3A4A" opacity=".5"/>
+      <rect x="0" y="650" width="1320" height="10" fill="#2A3A4A" opacity=".3"/>
+      <!-- Car silhouettes on line -->
+      <g fill="#6A7A8A" opacity=".6">
+        <ellipse cx="200" cy="570" rx="80" ry="35"/>
+        <ellipse cx="500" cy="570" rx="80" ry="35"/>
+        <ellipse cx="800" cy="570" rx="80" ry="35"/>
+        <ellipse cx="1100" cy="570" rx="80" ry="35"/>
+      </g>
+      <!-- Overhead lights -->
+      <g fill="#FFD700" opacity=".15">
+        <rect x="100" y="0" width="80" height="120"/><rect x="400" y="0" width="80" height="120"/>
+        <rect x="700" y="0" width="80" height="120"/><rect x="1000" y="0" width="80" height="120"/>
+      </g>
+      <rect y="700" width="1320" height="380" fill="#1A2A3A" opacity=".4"/>
+    </svg>
+    <div class="img-caption">Image: Ford</div>
+  </div>
+</section>
+
+<!-- ===== SLIDE 10: F-SERIES GDP WATERFALL ===== -->
+<section class="slide" style="padding:0">
+  <div style="position:absolute;top:0;left:0;width:440px;height:1080px;background:var(--green);padding:70px 50px;display:flex;flex-direction:column;justify-content:center">
+    <div class="eyebrow" style="color:rgba(255,255,255,.7);margin-bottom:12px">F-Series</div>
+    <h2 style="font-size:24px;font-weight:700;color:#fff;line-height:1.3;margin-bottom:30px">The F-Series contributes ~$49 billion to US GDP through production and multiplier effects</h2>
+    <div style="font-size:42px;font-weight:700;color:#fff">~$49B</div>
+    <div style="font-size:14px;color:rgba(255,255,255,.8);margin-top:8px">Total US GDP contribution<br>of the F-Series</div>
+  </div>
+  <div style="position:absolute;top:0;left:440px;width:1480px;height:1080px;padding:60px 60px">
+    <div style="font-size:12px;color:var(--grey-tx);margin-bottom:6px;font-weight:600">US GDP contribution of the F-Series ($billions)</div>
+    <svg viewBox="0 0 1400 560" style="width:100%;height:auto">
+      <g stroke="#E8ECEC" stroke-width="1">
+        <line x1="120" y1="60" x2="1360" y2="60"/><line x1="120" y1="140" x2="1360" y2="140"/>
+        <line x1="120" y1="220" x2="1360" y2="220"/><line x1="120" y1="300" x2="1360" y2="300"/>
+        <line x1="120" y1="380" x2="1360" y2="380"/><line x1="120" y1="460" x2="1360" y2="460"/>
+      </g>
+      <g class="axis-text" text-anchor="end">
+        <text x="110" y="64">55</text><text x="110" y="144">44</text><text x="110" y="224">33</text>
+        <text x="110" y="304">22</text><text x="110" y="384">11</text><text x="110" y="464">0</text>
+      </g>
+      <!-- Brackets (scale: 400/55=7.27) -->
+      <g stroke="#2E9E7B" stroke-width="2" fill="none">
+        <path d="M200,42 L200,35 L640,35 L640,42"/>
+        <path d="M720,42 L720,35 L1200,35 L1200,42"/>
+      </g>
+      <g class="bracket-label" text-anchor="middle">
+        <text x="420" y="28">Product GDP contribution: Manufacturing and sales ($31 billion)</text>
+        <text x="960" y="28">Multiplier effect: After-sales and employee respending ($18 billion)</text>
+      </g>
+      <!-- Direct: 0→11, y=460-80=380, h=80 -->
+      <rect x="200" y="380" width="120" height="80" fill="#2E9E7B" rx="2"/>
+      <text x="260" y="372" class="chart-value" text-anchor="middle">~11</text>
+      <line x1="320" y1="380" x2="360" y2="380" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Suppliers: 11→28, y=460-204=256, h=124 -->
+      <rect x="360" y="256" width="120" height="124" fill="#2E9E7B" rx="2"/>
+      <text x="420" y="248" class="chart-value" text-anchor="middle">~17</text>
+      <line x1="480" y1="256" x2="520" y2="256" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Dealers (Sales): 28→31, y=460-225=235, h=21 -->
+      <rect x="520" y="235" width="120" height="21" fill="#2E9E7B" rx="2"/>
+      <text x="580" y="227" class="chart-value" text-anchor="middle">~3</text>
+      <line x1="640" y1="235" x2="680" y2="235" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- gap between brackets -->
+      <line x1="640" y1="235" x2="720" y2="235" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Dealers (After-sales): 31→36, y=460-262=198, h=37 -->
+      <rect x="720" y="198" width="120" height="37" fill="#2E9E7B" rx="2"/>
+      <text x="780" y="190" class="chart-value" text-anchor="middle">~5</text>
+      <line x1="840" y1="198" x2="880" y2="198" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Community: 36→49, y=460-356=104, h=94 -->
+      <rect x="880" y="104" width="120" height="94" fill="#5CB89A" rx="2"/>
+      <text x="940" y="96" class="chart-value" text-anchor="middle">~13</text>
+      <line x1="1000" y1="104" x2="1040" y2="104" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Total: 0→49, y=460-356=104, h=356 -->
+      <rect x="1040" y="104" width="120" height="356" fill="#1E7A5E" rx="2"/>
+      <text x="1100" y="96" class="chart-value" text-anchor="middle">~49</text>
+      <!-- Axis -->
+      <line x1="120" y1="460" x2="1360" y2="460" stroke="#1F2A33" stroke-width="1.5"/>
+      <!-- Step labels -->
+      <g class="chart-step">
+        <text x="260" y="480">Direct</text>
+        <text x="420" y="480">Suppliers</text>
+        <text x="580" y="477">Dealers</text><text x="580" y="490">(Sales)¹</text>
+        <text x="780" y="477">Dealers (After-</text><text x="780" y="490">sales services)²</text>
+        <text x="940" y="480">Community impact</text>
+        <text x="1100" y="480" font-weight="700" fill="#1F2A33">Total</text>
+      </g>
+    </svg>
+    <!-- Category descriptions -->
+    <div style="display:flex;gap:12px;margin-top:12px">
+      <div style="flex:1;font-size:10px;color:var(--slate);text-align:center;line-height:1.4;padding:0 4px">Ford activities such as R&D, vehicle assembly</div>
+      <div style="flex:1;font-size:10px;color:var(--slate);text-align:center;line-height:1.4;padding:0 4px">Supplier activities such as part manufacturing, professional services</div>
+      <div style="flex:1;font-size:10px;color:var(--slate);text-align:center;line-height:1.4;padding:0 4px">Retail sale of F-Series trucks</div>
+      <div style="flex:1;font-size:10px;color:var(--slate);text-align:center;line-height:1.4;padding:0 4px">Repairs, servicing, financing, and insurance on F-Series vehicles</div>
+      <div style="flex:1;font-size:10px;color:var(--slate);text-align:center;line-height:1.4;padding:0 4px">Employee respending on community industries such as food, health care, etc.</div>
+    </div>
+    <p class="source" style="margin-top:20px">Sources: Bureau of Labor Statistics (2019); F-Series supplier spending (2019); F-Series P&amp;L (2019); F-Series plant-level costs and headcounts (2019); RIMS II ratios (2012 and 2017); Ford government relations (2019); public dealer reports; BCG analysis.<br>¹Based on vehicle sales accounting for approximately 35% of dealer gross profits. ²Does not include services and repairs by non-Ford dealers.</p>
+  </div>
+</section>
+
+<!-- ===== SLIDE 11: FORD GDP WATERFALL ===== -->
+<section class="slide" style="padding:60px 80px">
+  <div class="eyebrow" style="margin-bottom:8px">Ford</div>
+  <h2 class="slide-title" style="margin-bottom:20px">Ford USA contributes ~$100 billion to US GDP through production and multiplier effects</h2>
+  <div style="font-size:12px;color:var(--grey-tx);margin-bottom:6px;font-weight:600">US GDP contribution of Ford USA ($billions)</div>
+  <svg viewBox="0 0 1760 560" style="width:100%;height:auto">
+    <g stroke="#E8ECEC" stroke-width="1">
+      <line x1="120" y1="60" x2="1700" y2="60"/><line x1="120" y1="140" x2="1700" y2="140"/>
+      <line x1="120" y1="220" x2="1700" y2="220"/><line x1="120" y1="300" x2="1700" y2="300"/>
+      <line x1="120" y1="380" x2="1700" y2="380"/><line x1="120" y1="460" x2="1700" y2="460"/>
+    </g>
+    <g class="axis-text" text-anchor="end">
+      <text x="110" y="64">105</text><text x="110" y="144">84</text><text x="110" y="224">63</text>
+      <text x="110" y="304">42</text><text x="110" y="384">21</text><text x="110" y="464">0</text>
+    </g>
+    <g stroke="#2E9E7B" stroke-width="2" fill="none">
+      <path d="M220,42 L220,35 L740,35 L740,42"/>
+      <path d="M820,42 L820,35 L1380,35 L1380,42"/>
+    </g>
+    <g class="bracket-label" text-anchor="middle">
+      <text x="480" y="28">Product GDP contribution: Manufacturing and sales ($58 billion)</text>
+      <text x="1100" y="28">Multiplier effect: After-sales and employee respending ($42 billion)</text>
+    </g>
+    <!-- Scale: 400/105=3.81 -->
+    <!-- Direct: 0→19, y=460-72.4=388, h=72 -->
+    <rect x="220" y="388" width="140" height="72" fill="#2E9E7B" rx="2"/>
+    <text x="290" y="380" class="chart-value" text-anchor="middle">~19</text>
+    <line x1="360" y1="388" x2="400" y2="388" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <!-- Suppliers: 19→51, y=460-194.3=266, h=122 -->
+    <rect x="400" y="266" width="140" height="122" fill="#2E9E7B" rx="2"/>
+    <text x="470" y="258" class="chart-value" text-anchor="middle">~32</text>
+    <line x1="540" y1="266" x2="580" y2="266" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <!-- Dealers (Sales): 51→58, y=460-221=239, h=27 -->
+    <rect x="580" y="239" width="140" height="27" fill="#2E9E7B" rx="2"/>
+    <text x="650" y="231" class="chart-value" text-anchor="middle">~7</text>
+    <line x1="720" y1="239" x2="820" y2="239" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <!-- Dealers (After-sales): 58→71, y=460-270.5=190, h=49 -->
+    <rect x="820" y="190" width="140" height="49" fill="#2E9E7B" rx="2"/>
+    <text x="890" y="182" class="chart-value" text-anchor="middle">~13</text>
+    <line x1="960" y1="190" x2="1000" y2="190" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <!-- Community: 71→100, y=460-381=79, h=111 -->
+    <rect x="1000" y="79" width="140" height="111" fill="#5CB89A" rx="2"/>
+    <text x="1070" y="71" class="chart-value" text-anchor="middle">~29</text>
+    <line x1="1140" y1="79" x2="1180" y2="79" stroke="#D5D9DC" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <!-- Total: 0→100, y=460-381=79, h=381 -->
+    <rect x="1180" y="79" width="140" height="381" fill="#1E7A5E" rx="2"/>
+    <text x="1250" y="71" class="chart-value" text-anchor="middle">~100</text>
+    <line x1="120" y1="460" x2="1700" y2="460" stroke="#1F2A33" stroke-width="1.5"/>
+    <g class="chart-step">
+      <text x="290" y="480">Direct</text>
+      <text x="470" y="480">Suppliers</text>
+      <text x="650" y="480">Dealers (Sales)</text>
+      <text x="890" y="477">Dealers (After-sales</text><text x="890" y="490">services)</text>
+      <text x="1070" y="480">Community impact</text>
+      <text x="1250" y="480" font-weight="700" fill="#1F2A33">Total</text>
+    </g>
+  </svg>
+  <p class="source" style="position:absolute;bottom:40px;left:80px;right:80px">Sources: Bureau of Labor Statistics (2019); Ford US supplier spending (2019); Ford US P&amp;L (2019); RIMS II ratios (2012 and 2017); Ford government relations (2019); public dealer reports; BCG analysis.</p>
+</section>
+
+<!-- ===== SLIDE 12: SECTION - MANUFACTURING ===== -->
+<section class="slide">
+  <div class="sidebar" style="padding:0">
+    <div class="sec-nav-title" style="padding-top:70px">

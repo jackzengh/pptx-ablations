@@ -15,8 +15,5 @@ wheels/
 # Node
 node_modules/
 
-# Generated decks + intermediate build scripts
-outputs/
-
 # Tool logs
 logs/
